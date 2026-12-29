@@ -1,4 +1,4 @@
-# DouXia — Demo Documentation
+﻿﻿# DouXia — Demo Documentation
 
 [中文介绍](demo.zh.md)
 
@@ -39,7 +39,7 @@ Connect AI Platform → Chat & Auto-Capture → Import History
     ↓
 Search & Filter → Organize (Tags / Clusters / Graph)
     ↓
-AI Extract Knowledge (Summary / Knowledge Cards) → AI Recommended Cleanup
+AI Extract Knowledge (Summary / Knowledge Cards) → Smart Cleanup
     ↓
 Export (Markdown / HTML / PDF) → LAN Share / Backup
 ```
@@ -50,7 +50,7 @@ Export (Markdown / HTML / PDF) → LAN Share / Backup
 | **Import History** | User | Import existing conversations from supported platforms |
 | **Search & Organize** | User | Full-text search, filter, tag, cluster, visualize graph |
 | **AI Knowledge Extraction** | AI | Generate summaries and structured knowledge cards |
-| **AI Cleanup** | AI | Recommend outdated or low-value conversations for bulk delete |
+| **AI Cleanup** | AI | Recommend cleanup actions (delete / archive / merge) |
 | **Export & Share** | User | Export to Markdown/HTML/PDF, share via LAN, backup database |
 
 ---
@@ -101,55 +101,56 @@ AI Summary generates a concise overview of long conversations, saved alongside t
 
 ![AI Summary](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Summary.png)
 
-#### 3.2.2 AI Notes (Knowledge Cards)
+#### 3.2.2 Extract Card (Knowledge Cards)
 
-AI Notes extracts structured knowledge cards — key points, actionable items, and insights — from one or multiple conversations. Generated content can be reviewed and edited before saving:
+Extract Card distills structured knowledge cards — key points, actionable items, and insights — from one or multiple conversations. Generated content can be reviewed and edited before saving:
 
 ![AI Notes](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Notes.png)
 
-#### 3.2.3 AI Recommended Delete
+#### 3.2.3 Smart Cleanup
 
-AI analyzes all conversations and recommends which ones are outdated or low-value. Users review recommendations and delete in bulk:
+AI analyzes the conversation history and recommends cleanup actions — delete, archive, or merge. Users review the suggestions and apply or ignore them:
 
-![AI Recommended Delete](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
+![Smart Cleanup](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
 
 ---
 
 ### 3.3 Settings
 
-#### 3.3.1 AI Configuration
+#### 3.3.1 AI
 
-Configure the AI service used for smart features — API key, AI provider, and model parameters (temperature, max tokens):
+Configure the AI service used for smart features — pick a provider (doubao / qwen / deepseek / openai / anthropic) and enter its Base URL, model and API key. Credentials are stored per provider; temperature and max tokens use built-in defaults.
 
 ![AI Config](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Config.png)
 
 #### 3.3.2 AI Platform
 
-Manage connected AI platforms — enable/disable platforms, configure platform-specific settings, and set the default platform for new sessions:
+Manage connected AI platforms (Settings → AI → Platform Management) — enable or disable the platforms shown in the sidebar:
 
 ![AI Platform](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Platform.png)
 
-#### 3.3.3 Data Folder
+#### 3.3.3 Data Management (Data & Export)
 
 Choose the SQLite database directory, view database size and storage usage, and move the database to a different location:
 
-![Data Folder](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Data_Folder.png)
+![Data Management](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Data_Folder.png)
 
-#### 3.3.4 File Export Folder
+#### 3.3.4 Export Settings (Default Export Directory)
 
-Set a default export folder, choose export format (Markdown, HTML, PDF), and configure export options:
+Set a default export directory so exports save without prompting — the format (Markdown, HTML, PDF) is chosen at export time:
 
-![File Export Folder](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
+![Export Settings](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
 
-#### 3.3.5 Auto Import Settings
+#### 3.3.5 Auto-Capture
 
-Enable automatic import, set import frequency, and configure which platforms to auto-import from:
+Toggle auto-capture on to save conversations automatically once they complete
+(Settings → General). There is no import schedule or per-platform selection.
 
-![Auto Import](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Import_Auto.png)
+![Auto-Capture](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Import_Auto.png)
 
 #### 3.3.6 LAN Sharing
 
-Share your knowledge base on the local network — enable sharing, set the port, and let other devices browse via web browser:
+Share your knowledge base on the local network (Settings → General → LAN Sharing) — turn sharing on to get a shareable URL that other devices can open in a web browser:
 
 ![LAN Share](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Lan_Share.png)
 
@@ -163,7 +164,7 @@ Switch between English and Chinese interface; changes take effect immediately:
 
 ### 3.4 About
 
-View application information — current version, project website and repository, license, and credits:
+View application information — app name, current version and build commit:
 
 ![About](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_About.png)
 
@@ -177,7 +178,7 @@ DouXia adopts a local-first desktop architecture:
 
 - **Desktop Application**: Native desktop app (Electron) embedding AI platform webviews
 - **Storage Layer**: Local SQLite database with FTS5 full-text search index
-- **Capture Layer**: Platform-specific strategies — DOM scraping (Doubao/Yuanbao), API injection with Bearer token (DeepSeek), CDP network-layer interception (ChatGPT)
+- **Capture/Import Layer**: Doubao import via the main-process IM API (`recent_conv`); DOM scraping for Yuanbao live capture and sidebar enumeration; API injection with Bearer token (DeepSeek); network-layer fetch/XHR interception (ChatGPT)
 - **AI Pipeline**: User-configured AI provider for tagging, summarization, clustering, and knowledge card extraction
 - **Sharing Layer**: Local HTTP server for LAN browser-based knowledge base browsing
 

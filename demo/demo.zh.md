@@ -1,4 +1,4 @@
-# 豆匣 DouXia — 演示文档
+﻿﻿# 豆匣 DouXia — 演示文档
 
 [English](demo.md)
 
@@ -39,7 +39,7 @@
     ↓
 搜索与筛选 → 整理（标签 / 聚类 / 图谱）
     ↓
-AI 抽取知识（摘要 / 知识卡片） → AI 推荐清理
+AI 抽取知识（摘要 / 知识卡片） → 智能清理
     ↓
 导出（Markdown / HTML / PDF） → 局域网分享 / 备份
 ```
@@ -50,7 +50,7 @@ AI 抽取知识（摘要 / 知识卡片） → AI 推荐清理
 | **导入历史** | 用户 | 从受支持平台导入已有对话 |
 | **搜索与整理** | 用户 | 全文搜索、筛选、打标签、聚类、图谱可视化 |
 | **AI 知识抽取** | AI | 生成摘要与结构化知识卡片 |
-| **AI 清理** | AI | 推荐过时或低价值对话，批量删除 |
+| **智能清理** | AI | 推荐清理建议（删除 / 归档 / 合并） |
 | **导出与分享** | 用户 | 导出 Markdown/HTML/PDF、局域网分享、备份数据库 |
 
 ---
@@ -101,17 +101,17 @@ AI 摘要为长对话生成精炼概述，保存在对话旁便于快速查阅�
 
 ![AI 摘要](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Summary.png)
 
-#### 3.2.2 AI 笔记（知识卡片）
+#### 3.2.2 提取卡片（知识卡片）
 
-AI 笔记从一条或多条对话中抽取结构化知识卡片——关键点、可执行项与洞察。生成内容可在保存前审阅与编辑：
+「提取卡片」从一条或多条对话中抽取结构化知识卡片——关键点、可执行项与洞察。生成内容可在保存前审阅与编辑：
 
 ![AI 笔记](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Notes.png)
 
-#### 3.2.3 AI 推荐删除
+#### 3.2.3 智能清理
 
-AI 分析所有对话，推荐哪些过时或低价值。用户审阅推荐结果并批量删除：
+AI 分析对话历史，给出清理建议——删除、归档或合并。用户审阅建议后选择应用或忽略：
 
-![AI 推荐删除](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
+![智能清理](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
 
 ---
 
@@ -119,37 +119,37 @@ AI 分析所有对话，推荐哪些过时或低价值。用户审阅推荐结�
 
 #### 3.3.1 AI 配置
 
-配置用于智能功能的 AI 服务——API Key、AI 服务商及模型参数（温度、最大 token 数）：
+配置用于智能功能的 AI 服务——选择服务商（豆包 / 通义千问 / DeepSeek / OpenAI / Anthropic）并填写其 Base URL、模型与 API Key。凭据按服务商分别保存；温度与最大 token 数使用内置默认值。
 
 ![AI 配置](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Config.png)
 
 #### 3.3.2 AI 平台
 
-管理已连接的 AI 平台——启用/禁用平台、配置平台专属设置、设置新会话的默认平台：
+管理已连接的 AI 平台（设置 → AI 配置 → AI 平台管理）——启用或禁用侧栏中显示的平台：
 
 ![AI 平台](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Platform.png)
 
-#### 3.3.3 数据文件夹
+#### 3.3.3 数据管理（数据与导出）
 
 选择 SQLite 数据库目录，查看数据库大小与存储占用，并可将数据库移动到其他位置：
 
-![数据文件夹](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Data_Folder.png)
+![数据管理](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Data_Folder.png)
 
-#### 3.3.4 文件导出文件夹
+#### 3.3.4 导出设置（默认导出目录）
 
-设置默认导出文件夹，选择导出格式（Markdown、HTML、PDF），配置导出选项：
+设置默认导出目录，导出时无需再次选择位置——导出格式（Markdown、HTML、PDF）在导出时选择：
 
-![文件导出文件夹](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
+![导出设置](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
 
-#### 3.3.5 自动导入设置
+#### 3.3.5 自动捕获
 
-启用自动导入，设置导入频率，配置自动导入的平台：
+打开自动捕获开关，对话完成后自动入库（设置 → 通用）。没有导入频率或平台选择。
 
-![自动导入](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Import_Auto.png)
+![自动捕获](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Import_Auto.png)
 
 #### 3.3.6 局域网分享
 
-在局域网内分享知识库——启用分享、设置端口，让其他设备通过浏览器浏览：
+在局域网内分享知识库（设置 → 通用 → 局域网分享）——打开分享开关即可获得分享链接，其他设备可通过浏览器打开：
 
 ![局域网分享](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Lan_Share.png)
 
@@ -163,7 +163,7 @@ AI 分析所有对话，推荐哪些过时或低价值。用户审阅推荐结�
 
 ### 3.4 关于
 
-查看应用信息——当前版本、项目网站与仓库、许可证及致谢：
+查看应用信息——应用名称、当前版本与构建 commit：
 
 ![关于](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_About.png)
 
@@ -177,7 +177,7 @@ AI 分析所有对话，推荐哪些过时或低价值。用户审阅推荐结�
 
 - **桌面应用**：原生桌面应用（Electron），内嵌 AI 平台 webview
 - **存储层**：本地 SQLite 数据库 + FTS5 全文搜索索引
-- **捕获层**：按平台差异化策略——DOM 抓取（豆包/元宝）、API 注入 + Bearer token（DeepSeek）、CDP 网络层拦截（ChatGPT）
+- **捕获/导入层**：豆包导入走主进程 IM API（`recent_conv`）；元宝实时捕获与侧栏枚举使用 DOM 抓取；DeepSeek 使用 API 注入 + Bearer token；ChatGPT 使用网络层 fetch/XHR 请求拦截
 - **AI 流水线**：用户自配 AI 服务商，用于打标签、摘要、聚类与知识卡片抽取
 - **分享层**：本地 HTTP 服务器，支持局域网浏览器知识库浏览
 

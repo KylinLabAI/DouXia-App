@@ -19,12 +19,12 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 **Steps:**
 
 1. Download the installer from the [GitHub Releases page](https://github.com/KylinLabAI/DouXia-App/releases/latest)
-   - Windows: `DouXia-Setup-x.x.x.exe`
-   - macOS (Apple Silicon): `DouXia-x.x.x-arm64.dmg`
-   - macOS (Intel): `DouXia-x.x.x-x64.dmg`
+   - Windows: `douxia-x.x.x-setup.exe`
+   - macOS (Apple Silicon): `douxia-x.x.x-arm64.dmg`
+   - macOS (Intel): `douxia-x.x.x-x64.dmg`
 2. Run the installer and follow the prompts
 3. Launch DouXia from your applications folder
-   - You will see: The main window with Chat, Knowledge, and Settings tabs
+   - You will see: The main window with the platform chat, Knowledge, Settings, Account, and About tabs
 
 **Expected result:** DouXia launches and shows the main interface.
 
@@ -56,7 +56,7 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 | Problem | Solution |
 |---------|----------|
 | Platform page won't load | Check internet connection; the embedded browser needs network access |
-| Conversations not captured | Verify auto-capture is enabled in Settings → AI Platform |
+| Conversations not captured | Verify auto-capture is enabled in Settings → General → Capture Settings |
 
 ## Daily Operations
 
@@ -112,7 +112,7 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 **Prerequisites:**
 - Conversations in the Knowledge base
-- AI service configured (Settings → AI Configuration)
+- AI service configured (Settings → AI)
 
 **Steps:**
 
@@ -131,7 +131,7 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 | Problem | Solution |
 |---------|----------|
-| AI tagging produces no tags | Verify AI API key is set in Settings → AI Configuration |
+| AI tagging produces no tags | Verify AI API key is set in Settings → AI |
 | Graph appears empty | Generate tags and clusters first; the graph depends on tagged topics |
 
 ### Task: AI Summary & Knowledge Cards
@@ -144,7 +144,7 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 1. Select a conversation and trigger AI Summary
    - You will see: A concise overview saved alongside the conversation
-2. To extract structured notes, trigger AI Notes (Knowledge Cards)
+2. To extract structured notes, trigger Extract Card (Knowledge Cards)
    - You will see: Key points and actionable items extracted
 3. Review and edit the generated content
 4. Save the knowledge card to your knowledge base
@@ -158,7 +158,7 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 | Summary is inaccurate | Edit the result manually before saving |
 | AI request fails | Check API key, model parameters, and network connectivity |
 
-### Task: AI Recommended Cleanup
+### Task: Smart Cleanup
 
 **Prerequisites:**
 - Multiple conversations in the Knowledge base
@@ -166,11 +166,11 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 **Steps:**
 
-1. Open AI Recommended Delete
-   - You will see: A list of conversations the AI considers outdated or low-value
+1. Open Smart Cleanup (Knowledge → Smart Cleanup) and click Get AI Suggestions
+   - You will see: A list of recommendations — delete, archive, or merge — with the conversations involved
 2. Review the recommendations
-3. Select conversations to remove and delete in bulk
-   - You will see: Selected conversations permanently removed
+3. Apply the ones you agree with (or Ignore them); delete suggestions are executed in bulk
+   - You will see: Applied recommendations executed
 
 **Expected result:** Your knowledge base is decluttered, keeping only valuable conversations.
 
@@ -178,8 +178,8 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 | Problem | Solution |
 |---------|----------|
-| Useful conversation flagged | Uncheck it before deleting; recommendations are advisory only |
-| Bulk delete is slow | Large selections take time; wait for confirmation before closing |
+| Useful conversation flagged | Ignore that suggestion; recommendations are advisory only |
+| Applying suggestions is slow | Large selections take time; wait for confirmation before closing |
 
 ### Task: Delete Conversations
 
@@ -200,13 +200,13 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 | Problem | Solution |
 |---------|----------|
-| Deleted by mistake | Restore from a recent database backup (Settings → Data Folder) |
+| Deleted by mistake | Restore from a recent database backup (Settings → Data & Export → Data Management) |
 
 ### Task: Export Conversations
 
 **Prerequisites:**
 - Conversations to export
-- (Optional) Default export folder set in Settings → File Export Folder
+- (Optional) Default export folder set in Settings → Data & Export → Export Settings
 
 **Steps:**
 
@@ -232,8 +232,8 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 **Steps:**
 
-1. Go to Settings → LAN Sharing
-2. Enable LAN sharing and set a port number
+1. Go to Settings → General → LAN Sharing
+2. Turn LAN sharing on
    - You will see: A shareable URL displayed
 3. Open the URL on another device's web browser
    - You will see: Your knowledge base browsable from the other device
@@ -256,12 +256,16 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 **Steps:**
 
-1. Go to Settings → AI Configuration
-2. Enter your API key
-3. Choose an AI provider
-4. Configure model parameters (temperature, max tokens)
-5. Save settings and verify the connection
-   - You will see: Green status indicator confirming the AI service is reachable
+1. Go to Settings → AI
+2. Choose an AI provider (doubao / qwen / deepseek / openai / anthropic)
+3. Enter that provider's credentials (Base URL, model, API key)
+   - Credentials are stored **per provider** — each provider keeps its own key
+   - API keys are encrypted at rest using the OS keychain (Electron safeStorage)
+4. Save settings and verify the connection
+   - You will see: A success message confirming the AI service is reachable
+
+> Temperature and max tokens are not exposed in the UI; they use built-in
+> defaults. You can override the Base URL and the model name.
 
 **Expected result:** Smart features (tagging, summaries, clustering) are enabled.
 
@@ -269,32 +273,29 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 | Problem | Solution |
 |---------|----------|
-| AI service unreachable | Verify API key and network access |
-| Results are low quality | Adjust temperature or switch to a different model |
+| AI service unreachable | Verify the API key and network access for the selected provider |
+| Results are low quality | Switch to a different model or provider |
 
 ### Task: Manage AI Platforms
 
 **Steps:**
 
-1. Go to Settings → AI Platform
+1. Go to Settings → AI → Platform Management
 2. Enable or disable specific AI platforms
-3. Configure platform-specific settings
-4. Set the default platform for new sessions
    - You will see: Updated platform list reflecting your choices
 
-**Expected result:** Only your preferred platforms appear, with a default selected.
+**Expected result:** Only enabled platforms appear in the sidebar; switch platforms by selecting one in the sidebar.
 
 ### Task: Set Data & Export Folders
 
 **Steps:**
 
-1. Go to Settings → Data Folder
-   - Choose the directory for your SQLite database
+1. Go to Settings → Data & Export → Data Management
+   - Choose the directory for your SQLite database (restart required after changing)
    - View database size and storage usage
    - Move the database to a different location if needed
-2. Go to Settings → File Export Folder
-   - Set a default folder for exports
-   - Choose default export format and options
+2. Go to Settings → Data & Export → Export Settings
+   - Set a default export directory (if unset, exports go to the Desktop)
 
 **Expected result:** Data and exports are stored in your chosen locations.
 
@@ -304,27 +305,48 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 |---------|----------|
 | Database move fails | Ensure DouXia is idle and the target folder is writable |
 
-### Task: Configure Auto Import
+### Task: Configure Auto-Capture
 
 **Steps:**
 
-1. Go to Settings → Auto Import
-2. Enable automatic import
-3. Set the import frequency
-4. Choose which platforms to auto-import from
-   - You will see: Import schedule active
+1. Go to Settings → General
+2. Toggle **Auto-capture** on
+   - You will see: the switch turns on
 
-**Expected result:** New conversations are imported automatically on the configured schedule.
+**Expected result:** Conversations are saved automatically once they complete —
+no schedule or per-platform selection is involved.
 
 ### Task: Switch Language
 
 **Steps:**
 
-1. Go to Settings → Language
+1. Go to Settings → General → Language
 2. Choose English or Chinese
    - You will see: The interface updates immediately
 
 **Expected result:** All UI text and menus are translated.
+
+### Task: Account & License
+
+**Steps:**
+
+1. Go to the Account tab
+   - You will see: A status summary of your sign-in and license state
+2. DouXia starts with an anonymous trial session; you can upgrade it to a full LianXia account or sign in with an existing one (password, or third-party OAuth when the server offers it)
+3. If you have a license key, activate it in the license section
+   - You will see: License state shows as active and stays active across restarts
+
+**Expected result:** Product actions follow your sign-in and license state.
+
+### Task: Check for Updates
+
+**Steps:**
+
+1. Go to the About tab — it shows the app name, version, and build commit
+2. Click Check for Updates
+   - You will see: Checking… — if a new version is available: Download Update, then Install and Restart
+
+**Expected result:** DouXia updates through the in-app update flow.
 
 ## Troubleshooting
 
@@ -332,9 +354,9 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 
 **Steps:**
 
-1. Go to Settings → Data Folder
-2. Use the backup option to create a database snapshot
-3. To restore, select a previous backup file
+1. Go to Settings → Data & Export → Data Management
+2. Use Backup Database to create a database snapshot
+3. To restore, use Restore Database and select a previous backup file
    - You will see: Database restored to the snapshot state
 
 **Troubleshooting:**
@@ -355,10 +377,10 @@ Welcome to DouXia. This manual guides you through every feature, organized by wh
 | Search conversations | Knowledge tab → Search bar |
 | Filter conversations | Knowledge tab → Filter button |
 | Generate summary | Knowledge tab → AI Summary |
-| Generate knowledge card | Knowledge tab → AI Notes |
+| Generate knowledge card | Knowledge tab → Extract Card |
 | Export conversations | Knowledge tab → Export button |
-| Configure AI | Settings → AI Configuration |
-| Switch language | Settings → Language |
+| Configure AI | Settings → AI |
+| Switch language | Settings → General → Language |
 
 ### Glossary
 
