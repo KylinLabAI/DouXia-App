@@ -55,4 +55,4 @@ Your conversations. Your computer. Your rules.
 
 DouXia is a desktop app that turns scattered AI chats into organized, searchable, exportable knowledge — all stored locally on your computer.
 
-Download: https://github.com/KylinLabAI/DouXia-App/releases/latest
+Download: https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4

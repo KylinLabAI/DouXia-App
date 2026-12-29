@@ -65,7 +65,7 @@ juejin_tags: ["AI", "效率工具", "知识管理", "桌面应用", "Electron"]
 
 豆匣把跨平台的碎片化 AI 对话，变成一个本地、可搜索、可整理、可导出的个人知识库。数据始终留在你的电脑上，不上传任何服务器。你的对话，你的电脑，你做主。
 
-下载：https://github.com/KylinLabAI/DouXia-App/releases/latest
+下载：https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 ---
 作者简介：kylinlab.tech

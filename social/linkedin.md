@@ -32,6 +32,6 @@ DouXia solves this by embedding your AI platforms directly inside a native deskt
 
 Your conversations. Your computer. Your rules. DouXia turns months of fragmented Q&A into a structured, searchable personal knowledge base — without uploading anything to the cloud.
 
-Download DouXia: https://github.com/KylinLabAI/DouXia-App/releases/latest
+Download DouXia: https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 #AI #Productivity #KnowledgeManagement #Innovation

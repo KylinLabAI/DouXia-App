@@ -47,6 +47,6 @@ AI 用得越多，这个问题越严重。你最有价值的见解散落在你�
 
 你的对话，你的电脑，你做主。
 
-下载豆匣：https://github.com/KylinLabAI/DouXia-App/releases/latest
+下载豆匣：https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 关注我们，获取更多 AI 知识管理实践。

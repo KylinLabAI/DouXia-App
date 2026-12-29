@@ -55,6 +55,6 @@ visibility: "公开"
 
 豆匣最大的价值在于：把跨平台的碎片化 AI 对话，变成一个本地、可搜索、可整理、可导出的个人知识库。数据始终留在你的电脑上，不上传任何服务器。你的对话，你的电脑，你做主。
 
-下载体验：https://github.com/KylinLabAI/DouXia-App/releases/latest
+下载体验：https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 #AI #知识管理 #效率工具 #豆匣 #科技

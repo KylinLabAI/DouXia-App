@@ -2,7 +2,7 @@
 
 [English](demo.md)
 
-![豆匣 Logo](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/logo_256.png)
+![豆匣 Logo](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/logo_256.png)
 
 ---
 
@@ -14,10 +14,10 @@
 
 | 价值维度 | 说明 | 界面预览 |
 |----------|------|----------|
-| **永不丢失对话** | 自动捕获实时将每条对话保存到本地 SQLite 数据库 | ![导入](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Import.png) |
-| **瞬时找到任意内容** | 跨所有平台、所有 AI 对话的全文搜索（FTS5） | ![筛选](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Filter.png) |
-| **规模化整理** | AI 打标签、话题聚类与知识图谱可视化 | ![图谱](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Graph.png) |
-| **抽取真实知识** | 从散落对话中生成 AI 摘要与结构化知识卡片 | ![AI 摘要](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Summary.png) |
+| **永不丢失对话** | 自动捕获实时将每条对话保存到本地 SQLite 数据库 | ![导入](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Import.png) |
+| **瞬时找到任意内容** | 跨所有平台、所有 AI 对话的全文搜索（FTS5） | ![筛选](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Filter.png) |
+| **规模化整理** | AI 打标签、话题聚类与知识图谱可视化 | ![图谱](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Graph.png) |
+| **抽取真实知识** | 从散落对话中生成 AI 摘要与结构化知识卡片 | ![AI 摘要](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Summary.png) |
 
 ### 1.2 适用用户
 
@@ -25,10 +25,10 @@
 
 | 用户类型 | 核心用途 | 界面示例 |
 |----------|----------|----------|
-| **AI 重度用户** | 捕获并搜索跨多个平台的日常 AI 对话 | ![知识图谱](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Graph.png) |
-| **研究人员** | 将研究问答整理为可搜索、结构化的知识库 | ![AI 笔记](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Notes.png) |
-| **开发者** | 检索过往编程方案并导出复用 | ![导出设置](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png) |
-| **写作者** | 收集写作草稿与 AI 建议以备后用 | ![话题聚类](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png) |
+| **AI 重度用户** | 捕获并搜索跨多个平台的日常 AI 对话 | ![知识图谱](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Graph.png) |
+| **研究人员** | 将研究问答整理为可搜索、结构化的知识库 | ![AI 笔记](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Notes.png) |
+| **开发者** | 检索过往编程方案并导出复用 | ![导出设置](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_File_Export_Folder.png) |
+| **写作者** | 收集写作草稿与 AI 建议以备后用 | ![话题聚类](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png) |
 
 ---
 
@@ -63,7 +63,7 @@ AI 抽取知识（摘要 / 知识卡片） → 智能清理
 
 从任一受支持的 AI 平台将已有对话导入豆匣。可选择来源平台与导入范围（全部对话或仅近期对话）：
 
-![导入对话](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Import.png)
+![导入对话](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Import.png)
 
 导入对话为知识库奠定基础，支持跨所有平台的搜索、整理与分析。
 
@@ -71,25 +71,25 @@ AI 抽取知识（摘要 / 知识卡片） → 智能清理
 
 知识图谱可视化对话话题之间的联系。节点代表话题，边表示关系，点击节点可跳转到相关对话：
 
-![知识图谱](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Graph.png)
+![知识图谱](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Graph.png)
 
 #### 3.1.3 话题聚类
 
 豆匣按语义相似度自动将相关对话分组为聚类。每个聚类显示话题摘要，可重命名以便整理：
 
-![话题聚类](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png)
+![话题聚类](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png)
 
 #### 3.1.4 筛选对话
 
 筛选面板可按平台、日期范围、标签与状态缩小对话列表：
 
-![筛选](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Filter.png)
+![筛选](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Filter.png)
 
 #### 3.1.5 删除对话
 
 支持单条与批量删除，便于高效管理对话归档：
 
-![删除](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Delete.png)
+![删除](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Delete.png)
 
 ---
 
@@ -99,19 +99,19 @@ AI 抽取知识（摘要 / 知识卡片） → 智能清理
 
 AI 摘要为长对话生成精炼概述，保存在对话旁便于快速查阅：
 
-![AI 摘要](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Summary.png)
+![AI 摘要](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Summary.png)
 
 #### 3.2.2 提取卡片（知识卡片）
 
 「提取卡片」从一条或多条对话中抽取结构化知识卡片——关键点、可执行项与洞察。生成内容可在保存前审阅与编辑：
 
-![AI 笔记](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Notes.png)
+![AI 笔记](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Notes.png)
 
 #### 3.2.3 智能清理
 
 AI 分析对话历史，给出清理建议——删除、归档或合并。用户审阅建议后选择应用或忽略：
 
-![智能清理](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
+![智能清理](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
 
 ---
 
@@ -121,43 +121,43 @@ AI 分析对话历史，给出清理建议——删除、归档或合并。用�
 
 配置用于智能功能的 AI 服务——选择服务商（豆包 / 通义千问 / DeepSeek / OpenAI / Anthropic）并填写其 Base URL、模型与 API Key。凭据按服务商分别保存；温度与最大 token 数使用内置默认值。
 
-![AI 配置](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Config.png)
+![AI 配置](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_AI_Config.png)
 
 #### 3.3.2 AI 平台
 
 管理已连接的 AI 平台（设置 → AI 配置 → AI 平台管理）——启用或禁用侧栏中显示的平台：
 
-![AI 平台](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Platform.png)
+![AI 平台](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_AI_Platform.png)
 
 #### 3.3.3 数据管理（数据与导出）
 
 选择 SQLite 数据库目录，查看数据库大小与存储占用，并可将数据库移动到其他位置：
 
-![数据管理](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Data_Folder.png)
+![数据管理](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Data_Folder.png)
 
 #### 3.3.4 导出设置（默认导出目录）
 
 设置默认导出目录，导出时无需再次选择位置——导出格式（Markdown、HTML、PDF）在导出时选择：
 
-![导出设置](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
+![导出设置](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
 
 #### 3.3.5 自动捕获
 
 打开自动捕获开关，对话完成后自动入库（设置 → 通用）。没有导入频率或平台选择。
 
-![自动捕获](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Import_Auto.png)
+![自动捕获](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Import_Auto.png)
 
 #### 3.3.6 局域网分享
 
 在局域网内分享知识库（设置 → 通用 → 局域网分享）——打开分享开关即可获得分享链接，其他设备可通过浏览器打开：
 
-![局域网分享](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Lan_Share.png)
+![局域网分享](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Lan_Share.png)
 
 #### 3.3.7 语言设置
 
 在中英文界面间切换，更改立即生效：
 
-![语言](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Language.png)
+![语言](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Language.png)
 
 ---
 
@@ -165,7 +165,7 @@ AI 分析对话历史，给出清理建议——删除、归档或合并。用�
 
 查看应用信息——应用名称、当前版本与构建 commit：
 
-![关于](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_About.png)
+![关于](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_About.png)
 
 ---
 

@@ -35,6 +35,6 @@ Your data stays on your computer. No cloud uploads. No tracking.
 
 5/N
 Take control of your AI knowledge today.
-🔗 https://github.com/KylinLabAI/DouXia-App/releases/latest
+🔗 https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 #AI #Productivity #KnowledgeManagement

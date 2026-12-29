@@ -43,6 +43,6 @@ Instead of scrolling through hundreds of chats on each platform trying to find t
 
 ## Download
 
-https://github.com/KylinLabAI/DouXia-App/releases/latest
+https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 Looking forward to hearing your thoughts! 🙏

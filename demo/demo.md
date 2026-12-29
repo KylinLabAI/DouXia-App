@@ -2,7 +2,7 @@
 
 [中文介绍](demo.zh.md)
 
-![DouXia Logo](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/logo_256.png)
+![DouXia Logo](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/logo_256.png)
 
 ---
 
@@ -14,10 +14,10 @@ DouXia (Chinese: 豆匣) is an AI knowledge management desktop app that turns sc
 
 | Value Dimension | Description | Interface Preview |
 |-----------------|-------------|-------------------|
-| **Never lose a conversation** | Auto-capture saves every chat in real time to the local SQLite database | ![Import](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Import.png) |
-| **Find anything instantly** | Full-text search (FTS5) across all AI conversations, all platforms | ![Filter](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Filter.png) |
-| **Organize at scale** | AI-powered tagging, topic clustering, and knowledge graph visualization | ![Graph](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Graph.png) |
-| **Extract real knowledge** | AI summaries and structured knowledge cards from scattered chats | ![AI Summary](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Summary.png) |
+| **Never lose a conversation** | Auto-capture saves every chat in real time to the local SQLite database | ![Import](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Import.png) |
+| **Find anything instantly** | Full-text search (FTS5) across all AI conversations, all platforms | ![Filter](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Filter.png) |
+| **Organize at scale** | AI-powered tagging, topic clustering, and knowledge graph visualization | ![Graph](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Graph.png) |
+| **Extract real knowledge** | AI summaries and structured knowledge cards from scattered chats | ![AI Summary](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Summary.png) |
 
 ### 1.2 Applicable Users
 
@@ -25,10 +25,10 @@ DouXia is a single-user desktop app for individuals who rely heavily on AI assis
 
 | User Type | Core Use Case | Interface Example |
 |-----------|---------------|-------------------|
-| **AI Power Users** | Capture and search daily AI conversations across multiple platforms | ![Knowledge Graph](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Graph.png) |
-| **Researchers** | Organize research Q&A into a searchable, structured knowledge base | ![AI Notes](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Notes.png) |
-| **Developers** | Retrieve past coding solutions and export them for reuse | ![Export Settings](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png) |
-| **Writers** | Collect writing drafts and AI suggestions for later reference | ![Topic Clusters](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png) |
+| **AI Power Users** | Capture and search daily AI conversations across multiple platforms | ![Knowledge Graph](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Graph.png) |
+| **Researchers** | Organize research Q&A into a searchable, structured knowledge base | ![AI Notes](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Notes.png) |
+| **Developers** | Retrieve past coding solutions and export them for reuse | ![Export Settings](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_File_Export_Folder.png) |
+| **Writers** | Collect writing drafts and AI suggestions for later reference | ![Topic Clusters](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png) |
 
 ---
 
@@ -63,7 +63,7 @@ Export (Markdown / HTML / PDF) → LAN Share / Backup
 
 Bring your existing conversations into DouXia from any supported AI platform. Select the source platform and import scope (all conversations or recent ones):
 
-![Import Conversations](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Import.png)
+![Import Conversations](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Import.png)
 
 Importing conversations creates the foundation for your knowledge base, enabling search, organization, and analysis across all platforms.
 
@@ -71,25 +71,25 @@ Importing conversations creates the foundation for your knowledge base, enabling
 
 The knowledge graph visualizes connections between your conversation topics. Nodes represent topics, edges show relationships, and clicking nodes navigates to related conversations:
 
-![Knowledge Graph](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Graph.png)
+![Knowledge Graph](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Graph.png)
 
 #### 3.1.3 Topic Clusters
 
 DouXia automatically groups related conversations into clusters by semantic similarity. Each cluster shows a topic summary and can be renamed for better organization:
 
-![Topic Clusters](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png)
+![Topic Clusters](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Topic_Clusters.png)
 
 #### 3.1.4 Filter Conversations
 
 The filter panel narrows down the conversation list by platform, date range, tags, and status:
 
-![Filter](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Filter.png)
+![Filter](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Filter.png)
 
 #### 3.1.5 Delete Conversations
 
 Both single and batch deletion are supported for efficient archive management:
 
-![Delete](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_Delete.png)
+![Delete](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_Delete.png)
 
 ---
 
@@ -99,19 +99,19 @@ Both single and batch deletion are supported for efficient archive management:
 
 AI Summary generates a concise overview of long conversations, saved alongside the conversation for quick reference:
 
-![AI Summary](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Summary.png)
+![AI Summary](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Summary.png)
 
 #### 3.2.2 Extract Card (Knowledge Cards)
 
 Extract Card distills structured knowledge cards — key points, actionable items, and insights — from one or multiple conversations. Generated content can be reviewed and edited before saving:
 
-![AI Notes](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Notes.png)
+![AI Notes](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Notes.png)
 
 #### 3.2.3 Smart Cleanup
 
 AI analyzes the conversation history and recommends cleanup actions — delete, archive, or merge. Users review the suggestions and apply or ignore them:
 
-![Smart Cleanup](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
+![Smart Cleanup](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Knowledge_AI_Recommend_Delete.png)
 
 ---
 
@@ -121,44 +121,44 @@ AI analyzes the conversation history and recommends cleanup actions — delete, 
 
 Configure the AI service used for smart features — pick a provider (doubao / qwen / deepseek / openai / anthropic) and enter its Base URL, model and API key. Credentials are stored per provider; temperature and max tokens use built-in defaults.
 
-![AI Config](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Config.png)
+![AI Config](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_AI_Config.png)
 
 #### 3.3.2 AI Platform
 
 Manage connected AI platforms (Settings → AI → Platform Management) — enable or disable the platforms shown in the sidebar:
 
-![AI Platform](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_AI_Platform.png)
+![AI Platform](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_AI_Platform.png)
 
 #### 3.3.3 Data Management (Data & Export)
 
 Choose the SQLite database directory, view database size and storage usage, and move the database to a different location:
 
-![Data Management](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Data_Folder.png)
+![Data Management](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Data_Folder.png)
 
 #### 3.3.4 Export Settings (Default Export Directory)
 
 Set a default export directory so exports save without prompting — the format (Markdown, HTML, PDF) is chosen at export time:
 
-![Export Settings](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
+![Export Settings](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_File_Export_Folder.png)
 
 #### 3.3.5 Auto-Capture
 
 Toggle auto-capture on to save conversations automatically once they complete
 (Settings → General). There is no import schedule or per-platform selection.
 
-![Auto-Capture](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Import_Auto.png)
+![Auto-Capture](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Import_Auto.png)
 
 #### 3.3.6 LAN Sharing
 
 Share your knowledge base on the local network (Settings → General → LAN Sharing) — turn sharing on to get a shareable URL that other devices can open in a web browser:
 
-![LAN Share](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Lan_Share.png)
+![LAN Share](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Lan_Share.png)
 
 #### 3.3.7 Language Settings
 
 Switch between English and Chinese interface; changes take effect immediately:
 
-![Language](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_Settings_Language.png)
+![Language](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_Settings_Language.png)
 
 ---
 
@@ -166,7 +166,7 @@ Switch between English and Chinese interface; changes take effect immediately:
 
 View application information — app name, current version and build commit:
 
-![About](https://gitee.com/KylinLab/DouXia-App/raw/master/demo/resources/DouXia_About.png)
+![About](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/demo/resources/DouXia_About.png)
 
 ---
 

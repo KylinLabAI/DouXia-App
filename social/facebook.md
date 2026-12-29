@@ -23,6 +23,6 @@ The desktop app that turns your scattered AI chats into organized, searchable, e
 ✅ Works offline — your data stays on your device
 
 👉 Take control of your AI knowledge today.
-🔗 https://github.com/KylinLabAI/DouXia-App/releases/latest
+🔗 https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 #AI #Productivity #KnowledgeManagement

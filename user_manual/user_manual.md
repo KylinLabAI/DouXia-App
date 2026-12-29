@@ -2,7 +2,7 @@
 
 [中文介绍](user_manual.zh.md)
 
-![DouXia Logo](https://gitee.com/KylinLab/DouXia-App/raw/master/user_manual/resources/logo_256.png)
+![DouXia Logo](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/user_manual/resources/logo_256.png)
 
 ## Introduction
 

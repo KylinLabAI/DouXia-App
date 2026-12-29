@@ -21,6 +21,6 @@ hashtags: ["#AI", "#知识管理", "#效率工具", "#豆匣"]
 - 一键导出：Markdown / HTML / PDF，支持局域网分享
 - 本地存储 + 离线可用，数据不离开你的电脑
 
-下载体验：https://github.com/KylinLabAI/DouXia-App/releases/latest
+下载体验：https://github.com/KylinLabAI/DouXia-App/releases/tag/v1.1.4
 
 #AI #知识管理 #效率工具 #豆匣

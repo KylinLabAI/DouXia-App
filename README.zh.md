@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-![豆匣 Logo](https://gitee.com/KylinLab/DouXia-App/raw/master/resources/logo_256.png)
+![豆匣 Logo](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/resources/logo_256.png)
 
 将散落的 AI 对话整理为有序、可搜索、可导出知识的桌面应用。
 
@@ -37,7 +37,7 @@
 
 ## 文档
 
-- [用户手册](https://gitee.com/KylinLab/DouXia-App/raw/master/user_manual/user_manual.zh.md)
+- [用户手册](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/user_manual/user_manual.zh.md)
 - [官方网站](https://kylinlabai.github.io/zh/demos/douxia.html)
 
 ## 联系方式

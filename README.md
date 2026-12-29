@@ -2,7 +2,7 @@
 
 [中文介绍](README.zh.md)
 
-![DouXia Logo](https://gitee.com/KylinLab/DouXia-App/raw/master/resources/logo_256.png)
+![DouXia Logo](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/resources/logo_256.png)
 
 The desktop app that turns your scattered AI chats into organized, searchable, exportable knowledge.
 
@@ -37,7 +37,7 @@ The desktop app that turns your scattered AI chats into organized, searchable, e
 
 ## Documentation
 
-- [User Manual](https://gitee.com/KylinLab/DouXia-App/raw/master/user_manual/user_manual.md)
+- [User Manual](https://raw.githubusercontent.com/KylinLabAI/DouXia-App/master/user_manual/user_manual.md)
 - [Official Website](https://kylinlabai.github.io/demos/douxia.html)
 
 ## Contact
